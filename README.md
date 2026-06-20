@@ -2,8 +2,9 @@
 
 Um gerador de senhas simples e personalizável, feito com HTML, CSS e JavaScript puro.
 
-## Funcionalidades
+📌 Este projeto foi desenvolvido seguindo o tutorial da [Larissa Kich](https://github.com/Larissakich) no YouTube ([@larissakich](https://www.youtube.com/@larissakich)), como prática de HTML, CSS e JavaScript. O repositório original dela pode ser visto [aqui](https://github.com/Larissakich/password-generator). Estou retomando a programação após um tempo afastado da área, então a maior parte da estrutura segue o tutorial — usei o processo para revisar lógica, debugar erros e entender o funcionamento na prática.
 
+## Funcionalidades
 - Define a quantidade de caracteres da senha (entre 4 e 128)
 - Escolhe quais tipos de caractere incluir:
   - Letras maiúsculas
